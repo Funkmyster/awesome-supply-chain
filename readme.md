@@ -72,6 +72,8 @@
 
 ### Supplier Relationship Management
 - [SAP SRM](https://www.sap.com/products/supplier-relationship-management.html)
+- [ChinaBrandPath Importer Workbench](https://tools.chinabrandpath.com/) - Free browser-local 18-digit China USCC supplier verifier, WCO HS6 tariff lookup, DDP/CIF/FOB landed-cost calculator, and ISO 2859-1 AQL inspection planner.
+- [ChinaBrandPath USCC Export Benchmark](https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/) - Empirical registry benchmark of 1,190 Chinese export brands comparing direct manufacturers versus OEM brand firms.
 
 ## Revenue Management
 - [RevPy](https://github.com/flix-tech/RevPy)
