@@ -53,6 +53,7 @@
 - [Frepple](https://github.com/frePPLe/frepple)
 - [Knapsack Problem](https://en.wikipedia.org/wiki/Knapsack_problem)
 - [OMSolver](https://github.com/PointSlice/OMSolver)
+- [PackOpt](https://packopt.xyz) - Deterministic pure-Rust 3D bin-packing, multi-carrier DIM-weight freight optimizer, Pallet Ti-Hi loader, and EU PPWR empty-space engine (REST API & Remote MCP).
 - [Operations Management for Dummies](https://www.amazon.com/Operations-Management-Dummies-Mary-Anderson-ebook/dp/B00DWZHOK4)
 - [Stable Marriage Problem](https://en.wikipedia.org/wiki/Stable_marriage_problem)
 - [Traveling Salesman Problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem)
