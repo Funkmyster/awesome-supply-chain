@@ -51,6 +51,7 @@
 - [Bin Packing Problem](https://en.wikipedia.org/wiki/Bin_packing_problem)
 - [Demand Forcasting](https://en.wikipedia.org/wiki/Demand_forecasting)
 - [Frepple](https://github.com/frePPLe/frepple)
+- [Global Semi-Trailer Road Regulations (28 Markets)](https://github.com/andylua-beep/kales-trailer-road-regulations) - Open JSON reference dataset and axle-load compliance checker covering 28 global freight jurisdictions.
 - [Knapsack Problem](https://en.wikipedia.org/wiki/Knapsack_problem)
 - [OMSolver](https://github.com/PointSlice/OMSolver)
 - [Operations Management for Dummies](https://www.amazon.com/Operations-Management-Dummies-Mary-Anderson-ebook/dp/B00DWZHOK4)
