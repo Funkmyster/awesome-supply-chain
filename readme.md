@@ -72,6 +72,8 @@
 
 ### Supplier Relationship Management
 - [SAP SRM](https://www.sap.com/products/supplier-relationship-management.html)
+- [ChinaBrandPath Importer Workbench](https://tools.chinabrandpath.com/rfq-supplier-compare) - Free browser-local EXW/FOB/CIF/DDP supplier quote comparator, WCO 6-digit HS lookup, ISO 2859-1 AQL inspection planner, and China USCC verification toolkit.
+- [IncoDesk](https://incodesk.com/) - Local-first desktop trade compliance desk and MCP server for destination pre-clearance checks, Incoterms 2020 landed-cost modeling, and supplier verification.
 
 ## Revenue Management
 - [RevPy](https://github.com/flix-tech/RevPy)
