@@ -1,4 +1,5 @@
 # Awesome Supply Chain [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine (Blood language): verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, re-hash on read, verified rootfs assembly. 0.8 MB static binary, no daemon. MIT.
 
 > Supply Chain Management Blogs, Podcasts, Projects, and Examples.
 
