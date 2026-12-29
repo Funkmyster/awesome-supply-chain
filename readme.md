@@ -86,6 +86,7 @@
 - [Open Procure](https://github.com/munirent/openprocure)
 
 ## Warehouse Management
+- [Packing List to Excel](https://packinglisttoexcel.com/) - Browser tool for converting supplier packing lists (PDF, scan, Excel, CSV) to clean spreadsheets and reconciling CI/PL/BOL weights, carton ranges, HS codes, and ISO 6346 container numbers.
 - [Warehouse Management 2nd Edition: A Complete Guide](https://www.amazon.com/Warehouse-Management-Improving-Efficiency-Minimizing-ebook/dp/B00KJ2ZG5S/)
 
 
