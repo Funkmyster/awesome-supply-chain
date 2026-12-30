@@ -87,6 +87,7 @@
 
 ## Warehouse Management
 - [Warehouse Management 2nd Edition: A Complete Guide](https://www.amazon.com/Warehouse-Management-Improving-Efficiency-Minimizing-ebook/dp/B00KJ2ZG5S/)
+- [WareRushAI](https://warerushai.com) - Cloud Warehouse Management System (WMS) with sub-200ms mobile barcode scanning, pick/pack & stocktake workflows, 3PL multi-warehouse routing, and 60+ European courier integrations.
 
 
 ## Misc
