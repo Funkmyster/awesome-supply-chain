@@ -26,6 +26,7 @@
 ## Analytics
 - [Open Supply Chains](https://github.com/supplychainstudies/OpenSupplyChains)
 - [Suppychainpy](https://github.com/KevinFasusi/supplychainpy)
+- [3PL Invoice Auditor CLI](https://github.com/benjaminsamson0210/3pl-invoice-auditor-cli) - Open-source zero-dependency Node CLI for auditing 3PL fulfillment CSV invoices against rate cards and stripping customer PII (MIT).
 
 ## Healthcare
 - [Nurse Scheduling Problem](https://en.wikipedia.org/wiki/Nurse_scheduling_problem)
